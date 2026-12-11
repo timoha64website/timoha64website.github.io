@@ -69,19 +69,23 @@
     </text>
     <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,276.5  L 20.5,340.5  L 84.5,340.5  L 84.5,276.5  L 20.5,276.5 "/>
     <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
-      <tspan  x="52.5" y="313.5">ВЗ, сп</tspan>
+      <tspan  x="52.5" y="304.65">ВЗ,</tspan>
+      <tspan  x="52.5" y="322.35">спасен.</tspan>
     </text>
     <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,340.5  L 20.5,404.5  L 84.5,404.5  L 84.5,340.5  L 20.5,340.5 "/>
     <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
-      <tspan  x="52.5" y="377.5">ВЗ, пог</tspan>
+      <tspan  x="52.5" y="368.65">ВЗ,</tspan>
+      <tspan  x="52.5" y="386.35">погиб.</tspan>
     </text>
     <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,404.5  L 20.5,468.5  L 84.5,468.5  L 84.5,404.5  L 20.5,404.5 "/>
     <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
-      <tspan  x="52.5" y="441.5">НЗ, сп</tspan>
+      <tspan  x="52.5" y="432.65">НЗ,</tspan>
+      <tspan  x="52.5" y="450.35">спасен.</tspan>
     </text>
     <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,468.5  L 20.5,532.5  L 84.5,532.5  L 84.5,468.5  L 20.5,468.5 "/>
     <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
-      <tspan  x="52.5" y="505.5">НЗ, пог</tspan>
+      <tspan  x="52.5" y="496.65">НЗ,</tspan>
+      <tspan  x="52.5" y="514.35">погиб.</tspan>
     </text>
     <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 212.5,340.5  L 212.5,404.5  L 596.5,404.5  L 596.5,340.5  L 212.5,340.5 "/>
     <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
