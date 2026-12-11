@@ -1,0 +1,118 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+	"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+
+<svg  width="617" height="553" viewBox="0 0 617 553" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  version="1.1">
+  <desc>Lekh Diagram</desc>
+  <g>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 212.5,468.5  L 212.5,532.5  L 596.5,532.5  L 596.5,468.5  L 212.5,468.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="404.5" y="505.5">Ад</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 276.5,404.5  L 276.5,468.5  L 596.5,468.5  L 596.5,404.5  L 276.5,404.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="436.5" y="441.5">Рай</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 212.5,404.5  L 212.5,468.5  L 276.5,468.5  L 276.5,404.5  L 212.5,404.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="244.5" y="441.5">Ад</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 212.2222,276.5  L 212.2222,340.5  L 404.2222,340.5  L 404.2222,276.5  L 212.2222,276.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="308.2222" y="313.5">Ад</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 404.5,276.5  L 404.5,340.5  L 596.5,340.5  L 596.5,276.5  L 404.5,276.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="500.5" y="313.5">Рай</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 212.2222,148.5  L 212.2222,212.5  L 340.2222,212.5  L 340.2222,148.5  L 212.2222,148.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="276.2222" y="185.5">Тело живо</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 340.2222,148.5  L 340.2222,212.5  L 468.2222,212.5  L 468.2222,148.5  L 340.2222,148.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="404.2222" y="185.5">Тело мертво</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 212.2222,84.5  L 212.2222,148.5  L 468.2222,148.5  L 468.2222,84.5  L 212.2222,84.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="340.2222" y="121.5">Смертное тело</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 84.5,84.5  L 84.5,148.5  L 212.5,148.5  L 212.5,84.5  L 84.5,84.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="148.5" y="112.65">Бессмертное</tspan>
+      <tspan  x="148.5" y="130.35">тело</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 468.5,84.5  L 468.5,148.5  L 596.5,148.5  L 596.5,84.5  L 468.5,84.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="532.5" y="112.65">Бессмертное</tspan>
+      <tspan  x="532.5" y="130.35">тело</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 340.2222,212.5  L 340.2222,276.5  L 404.2222,276.5  L 404.2222,212.5  L 340.2222,212.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="372.2222" y="240.65">До</tspan>
+      <tspan  x="372.2222" y="258.35">Христа</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 404.2222,212.5  L 404.2222,276.5  L 468.2222,276.5  L 468.2222,212.5  L 404.2222,212.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="436.2222" y="240.65">После</tspan>
+      <tspan  x="436.2222" y="258.35">Христа</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 276.2222,212.5  L 276.2222,276.5  L 340.2222,276.5  L 340.2222,212.5  L 276.2222,212.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="308.2222" y="240.65">После</tspan>
+      <tspan  x="308.2222" y="258.35">Христа</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 212.2222,212.5  L 212.2222,276.5  L 276.2222,276.5  L 276.2222,212.5  L 212.2222,212.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="244.2222" y="240.65">До</tspan>
+      <tspan  x="244.2222" y="258.35">Христа</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,276.5  L 20.5,340.5  L 84.5,340.5  L 84.5,276.5  L 20.5,276.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="52.5" y="313.5">ВЗ, сп</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,340.5  L 20.5,404.5  L 84.5,404.5  L 84.5,340.5  L 20.5,340.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="52.5" y="377.5">ВЗ, пог</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,404.5  L 20.5,468.5  L 84.5,468.5  L 84.5,404.5  L 20.5,404.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="52.5" y="441.5">НЗ, сп</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,468.5  L 20.5,532.5  L 84.5,532.5  L 84.5,468.5  L 20.5,468.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="52.5" y="505.5">НЗ, пог</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 212.5,340.5  L 212.5,404.5  L 596.5,404.5  L 596.5,340.5  L 212.5,340.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="404.5" y="377.5">Ад</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 84.5,148.5  L 84.5,276.5  L 212.5,276.5  L 212.5,148.5  L 84.5,148.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="148.5" y="217.5">Адам и Ева</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 468.5,148.5  L 468.5,276.5  L 596.5,276.5  L 596.5,148.5  L 468.5,148.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="532.5" y="190.95">Состояние</tspan>
+      <tspan  x="532.5" y="208.65">после Второго</tspan>
+      <tspan  x="532.5" y="226.35">Пришествия</tspan>
+      <tspan  x="532.5" y="244.05">Христа</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 84.5,340.5  L 84.5,532.5  L 212.5,532.5  L 212.5,340.5  L 84.5,340.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="148.5" y="441.5">—</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 84.5,276.5  L 84.5,340.5  L 212.5,340.5  L 212.5,276.5  L 84.5,276.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="148.5" y="313.5">Рай</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,276.5  L 84.5,276.5  L 84.5,84.5  L 20.5,84.5  L 20.5,276.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:15px;  font-weight:bold;  fill:rgb(0, 0, 0);  text-anchor: middle;" transform="rotate(270 52.5 180.5)">
+      <tspan  x="52.5" y="185.5">Период</tspan>
+    </text>
+    <path  stroke-linecap="round"  stroke-width="2" stroke="rgb(0, 0, 0)" fill="none" d=" M 20.5,20.5  L 20.5,84.5  L 596.5,84.5  L 596.5,20.5  L 20.5,20.5 "/>
+    <text  style="font-family:&quot;Noto Sans&quot;, sans-serif; font-size:20px;  font-weight:bold;  fill:rgb(0, 0, 0);  text-anchor: middle;">
+      <tspan  x="308.5" y="60">Состояние души</tspan>
+    </text>
+  </g>
+</svg>
