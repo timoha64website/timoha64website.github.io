@@ -5,14 +5,14 @@ body {
 }
 
 p {
-    margin: 0px;
+    margin: 0;
     text-indent: 23px;
     line-height: 135%;
 }
 
 ul, ol {
-    margin-top: 0px;
-    margin-bottom: 0px;
+    margin-top: 0;
+    margin-bottom: 0;
     line-height: 150%;
 }
 
